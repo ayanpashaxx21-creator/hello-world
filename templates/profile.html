@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>User Profile</title>
+</head>
+<body>
+    <h1>User Profile</h1>
+    <form method="post">
+        <input type="text" name="name" placeholder="Name" value="{{ profile.name or '' }}" required><br>
+        <input type="email" name="email" placeholder="Email" value="{{ profile.email or '' }}" required><br>
+        <input type="number" name="age" placeholder="Age" value="{{ profile.age or '' }}" required><br>
+        <button type="submit">Save Profile</button>
+    </form>
+    <a href="{{ url_for('home') }}">Back to Home</a>
+</body>
+</html>
